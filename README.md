@@ -3,7 +3,7 @@
 
 ## 👋 About Me
 
-I'm a **Senior Software Engineer with 11+ years of experience** building enterprise and full-stack applications across aerospace, healthcare, finance, government, and insurance. My work spans distributed systems, APIs, architecture, and performance optimization, combining modern AI capabilities with practical engineering discipline. My current specialist work also includes AI training, code review, challenging model reasoning, and interface evaluation.
+I'm a **Senior Software Engineer with 8 years of experience** building enterprise and full-stack applications across aerospace, healthcare, finance, government, and insurance. My work spans distributed systems, APIs, architecture, and performance optimization, combining modern AI capabilities with practical engineering discipline. My current specialist work also includes AI training, code review, challenging model reasoning, and interface evaluation.
 
 ## 🧠 Current Specialist Work
 
