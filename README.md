@@ -81,6 +81,6 @@ Also building: [AI Prompt Evaluator](https://github.com/unicodechef727/ai-prompt
 | Area | Technologies & Focus |
 | :--- | :--- |
 | **AI & Evaluation** | LLM applications · AI agents · Prompt engineering · Model evaluation · Data annotation · MCP |
-| **Backend & Data** | Python · C# · .NET · ASP.NET Core · Java · REST APIs · SQL Server · SQLite |
+| **Backend & Data** | Python · C# · .NET · ASP.NET Core · Java · REST APIs · SQL Server · SQLite · MongoDB · Rust |
 | **Frontend** | Vue.js · React · Next · Angular · Blazor · JavaScript · TypeScript |
 | **Delivery & Tooling** | Git · Docker · Azure DevOps · GitHub Actions · Jira |
