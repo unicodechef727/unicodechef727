@@ -18,7 +18,7 @@ Reviewing generated code for correctness, clarity, and maintainability; providin
 </td>
 <td width="34%" valign="top">
 
-**🧩 Software Engineering & AI Stumping**
+**🧩 Software Engineering & AI Training**
 
 Developing challenging engineering tasks and edge cases that probe model reasoning, expose implementation gaps, and inform evaluation.
 
@@ -75,8 +75,6 @@ Also building: [AI Prompt Evaluator](https://github.com/unicodechef727/ai-prompt
 <p align="center">
 <img height="36" src="https://skillicons.dev/icons?i=py,cs,dotnet,java,js,ts,vue,react,docker,git,azure,githubactions&theme=light&perline=12" alt="Python, C#, .NET, Java, JavaScript, TypeScript, Vue, React, Docker, Git, Azure, GitHub Actions" />
 </p>
-
-
 
 | Area | Technologies & Focus |
 | :--- | :--- |
