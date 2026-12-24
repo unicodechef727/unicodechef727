@@ -54,6 +54,7 @@ Responsive transaction dashboard with combined filters, input validation, browse
 
 `React` `Vite` `Vitest` `CSS`
 
+
 </td>
 <td width="33%" valign="top">
 
@@ -74,6 +75,8 @@ Also building: [AI Prompt Evaluator](https://github.com/unicodechef727/ai-prompt
 <p align="center">
 <img height="36" src="https://skillicons.dev/icons?i=py,cs,dotnet,java,js,ts,vue,react,docker,git,azure,githubactions&theme=light&perline=12" alt="Python, C#, .NET, Java, JavaScript, TypeScript, Vue, React, Docker, Git, Azure, GitHub Actions" />
 </p>
+
+
 
 | Area | Technologies & Focus |
 | :--- | :--- |
